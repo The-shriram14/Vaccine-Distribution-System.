@@ -1,0 +1,6 @@
+region,population_density,past_cases,healthcare_score,actual_demand
+Downtown,2500,150,6,18000
+Suburbs,800,30,8,4500
+Rural-North,200,10,9,1500
+Industrial-East,1800,90,5,12000
+West-Coast,1200,55,7,7500
